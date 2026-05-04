@@ -1,0 +1,4 @@
+model,accuracy,recall,precision,f1,roc_auc,fn,fp
+DecisionTree,0.9474,0.9048,0.95,0.9268,0.9448,4,2
+NaiveBayes,0.9298,0.9048,0.9048,0.9048,0.9868,4,4
+Baseline,0.5965,0.4048,0.4474,0.425,0.5565,25,21

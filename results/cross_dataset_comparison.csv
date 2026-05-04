@@ -1,0 +1,5 @@
+Veri Seti,Model,CV Recall,Test Recall,Test AUC,Test FN,Hipotez (varsayilan)
+Meme Kanseri,Karar Agaci,0.9579,0.9048,0.9448,4,RED
+Diyabet,Karar Agaci,0.6122,0.5185,0.7723,26,RED
+Meme Kanseri,Naive Bayes,0.9544,0.9048,0.9868,4,RED
+Diyabet,Naive Bayes,0.5984,0.6296,0.7646,20,RED
